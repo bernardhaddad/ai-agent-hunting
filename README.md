@@ -62,7 +62,7 @@ correlations that don't care what the agent is called:
 - interpreter starting a shell + whoami/hostname/ipconfig with an AppData parent
 - 10+ processes a minute from a bash.exe under AppData
 
-On the lab events all three fired, and still fired after I renamed the agent. The
+On the lab-modelled events all three fired, and still fired after I renamed the agent. The
 Hermes-named rules didn't.
 
 ## Scripts
